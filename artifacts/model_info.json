@@ -1,0 +1,10 @@
+{
+  "model_type": "Regularized_RF",
+  "training_samples": 40000,
+  "fraud_cases": 83,
+  "cv_auc_mean": 0.9739628883595867,
+  "cv_auc_std": 0.038734437827839335,
+  "train_auc": 0.999916149525505,
+  "test_auc": 0.8886666155994601,
+  "overfitting_gap": 0.11124953392604486
+}
